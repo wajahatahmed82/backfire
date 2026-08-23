@@ -1,0 +1,22 @@
+{
+  "name": "backfire",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BACKFIRE - every bullet you fire comes back at you.",
+  "scripts": {
+    "dev": "python -m http.server 5178",
+    "ios:add": "npx cap add ios",
+    "ios:sync": "npx cap sync ios",
+    "ios:open": "npx cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/ios": "^6.1.2",
+    "@capacitor/haptics": "^6.0.1",
+    "@capacitor/splash-screen": "^6.0.2",
+    "@capacitor/status-bar": "^6.0.1"
+  }
+}

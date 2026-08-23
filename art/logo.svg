@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <filter id="g" x="-30%" y="-60%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" fill="#06070f"/>
+  <g filter="url(#g)" font-family="Avenir Next, Helvetica Neue, Helvetica, Arial, sans-serif"
+     font-weight="800" font-size="150" letter-spacing="18" text-anchor="middle">
+    <text x="600" y="168" fill="#ff2fb0" opacity="0.55" transform="translate(7 5)">BACKFIRE</text>
+    <text x="600" y="168" fill="#38f2ff">BACKFIRE</text>
+  </g>
+  <text x="600" y="232" fill="#7fa6bd" font-family="Avenir Next, Helvetica, Arial, sans-serif"
+        font-size="30" font-weight="700" letter-spacing="11" text-anchor="middle">
+    EVERY BULLET COMES BACK
+  </text>
+</svg>

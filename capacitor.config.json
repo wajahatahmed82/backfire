@@ -1,0 +1,22 @@
+{
+  "appId": "com.backfire.game",
+  "appName": "Backfire",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "backgroundColor": "#06070f",
+    "limitsNavigationsToAppBoundDomains": true
+  },
+  "server": {
+    "iosScheme": "capacitor"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#06070f",
+      "showSpinner": false
+    }
+  }
+}
