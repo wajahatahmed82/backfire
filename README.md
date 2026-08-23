@@ -2,6 +2,8 @@
 
 Every bullet you fire comes back at you, forever.
 
+**Play: https://wajahatahmed82.github.io/backfire/**
+
 A one-thumb portrait arcade shooter for iPhone. Every shot is recorded; every
 6 seconds every shot you have ever fired replays from where you fired it, and
 those replays kill you. They also kill enemies, which is what makes the
@@ -15,6 +17,15 @@ mechanic a game rather than a punishment.
 ES modules need a server; opening index.html over file:// will not work.
 
 Desktop testing: WASD/arrows to move, space to fire.
+
+## Build and deploy
+
+    npx esbuild src/main.js --bundle --format=iife --minify --outfile=dist/bundle.js
+    node tools/build.js
+    git add -A && git commit -m "..." && git push
+
+`tools/build.js` inlines the CSS and the bundle into one file and writes it to
+`dist/` and to `docs/`. GitHub Pages serves `docs/` and redeploys on push.
 
 ## Layout
 
